@@ -1,0 +1,55 @@
+ignore-empty-password
+disable-caps-lock-text
+font=JetBrainsMono Nerd Font Propo
+indicator
+indicator-radius=120
+indicator-thickness=10
+clock
+timestr=%I:%M %p
+datestr=%a, %b %d
+
+# Background color
+color=#3c3836
+
+# Layout text colors
+layout-bg-color=#00000000
+layout-border-color=#00000000
+layout-text-color=#e0def4
+
+# Text color
+text-color=#458588
+text-clear-color=#31748f
+text-caps-lock-color=#fabd2f
+text-ver-color=#b8bb26
+text-wrong-color=#d65d0e
+
+# Highlight segments
+bs-hl-color=#23213666
+key-hl-color=#458588
+caps-lock-bs-hl-color=#23213666
+caps-lock-key-hl-color=#fabd2f
+
+# Highlight segments separator
+separator-color=#00000000
+
+# Inside of the indicator
+inside-color=#45858855
+inside-clear-color=#31748f55
+inside-caps-lock-color=#fabd2f55
+inside-ver-color=#b8bb2655
+inside-wrong-color=#d65d0e55
+
+# Line between the inside and ring
+line-color=#45858811
+line-clear-color=#31748f11
+line-caps-lock-color=#fabd2f11
+line-ver-color=#b8bb2611
+line-wrong-color=#d65d0e11
+
+# Indicator ring
+ring-color=#458588aa
+ring-clear-color=#31748faa
+ring-caps-lock-color=#fabd2faa
+ring-ver-color=#b8bb26aa
+ring-wrong-color=#d65d0eaa
+

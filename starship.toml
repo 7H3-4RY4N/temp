@@ -1,0 +1,84 @@
+"$schema" = "https://starship.rs/config-schema.json"
+format = "[](#504945)$os$username[](bg:#fe8019 fg:#504945)$directory[](fg:#fe8019 bg:#b8bb26)$git_branch$git_status[](fg:#b8bb26 bg:#8ec07c)$c$cpp$rust$golang$nodejs$python[](fg:#8ec07c bg:#83a598)$docker_context[](fg:#83a598 bg:#d3869b)$time[ ](fg:#d3869b)$line_break$character"
+
+[c]
+format = "[[ $symbol( $version) ](fg:#282828 bg:#8ec07c)]($style)"
+style = "bg:#8ec07c"
+symbol = " "
+
+[character]
+error_symbol = "[](bold #fb4934)"
+success_symbol = "[](bold #b8bb26)"
+vimcmd_symbol = "[](bold #b8bb26)"
+
+[cpp]
+format = "[[ $symbol( $version) ](fg:#282828 bg:#8ec07c)]($style)"
+style = "bg:#8ec07c"
+symbol = " "
+
+[directory]
+format = "[ $path ]($style)"
+style = "fg:#282828 bg:#fe8019"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[docker_context]
+format = "[[ $symbol( $context) ](fg:#282828 bg:#83a598)]($style)"
+style = "bg:#83a598"
+symbol = ""
+
+[git_branch]
+format = "[[ $symbol $branch ](fg:#282828 bg:#b8bb26)]($style)"
+style = "bg:#b8bb26"
+symbol = ""
+
+[git_status]
+ahead = "⇡"
+behind = "⇣"
+conflicted = "="
+deleted = "✘"
+diverged = "⇕"
+format = "[[($all_status$ahead_behind )](fg:#282828 bg:#b8bb26)]($style)"
+modified = "!"
+renamed = "»"
+staged = "+"
+stashed = "$"
+style = "bg:#b8bb26"
+untracked = "?"
+
+[line_break]
+disabled = false
+
+[nodejs]
+format = "[[ $symbol( $version) ](fg:#282828 bg:#8ec07c)]($style)"
+style = "bg:#8ec07c"
+symbol = ""
+
+[os]
+disabled = false
+style = "bg:#504945 fg:#d5c4a1"
+
+[os.symbols]
+NixOS = " "
+
+[python]
+format = "[[ $symbol( $version) ](fg:#282828 bg:#8ec07c)]($style)"
+style = "bg:#8ec07c"
+symbol = " "
+
+[rust]
+format = "[[ $symbol( $version) ](fg:#282828 bg:#8ec07c)]($style)"
+style = "bg:#8ec07c"
+symbol = ""
+
+[time]
+disabled = false
+format = "[[  $time ](fg:#282828 bg:#d3869b)]($style)"
+style = "bg:#d3869b"
+time_format = "%R"
+
+[username]
+format = "[ $user ]($style)"
+show_always = true
+style_root = "bg:#504945 fg:#d5c4a1"
+style_user = "bg:#504945 fg:#d5c4a1"

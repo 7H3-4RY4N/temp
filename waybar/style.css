@@ -1,0 +1,65 @@
+* {
+  font-family: JetBrainsMono Nerd Font Propo;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 0px;
+  margin: 0;
+  padding: 0;
+}
+
+#waybar {
+  background-color:#3c3836;
+  color: #fbf1c7;
+  min-height: 26px;
+}
+
+#workspaces,
+#backlight,
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#idle_inhibitor {
+  padding: 0 15px;
+  margin: 0;
+}
+
+
+#workspaces button {
+  color: #458588;
+  padding: 0 5px;
+}
+
+#workspaces button.active {
+  color: #fabd2f;
+  background-color: #31748f;
+}
+
+#pulseaudio {
+  color: #ebdbb2;
+}
+
+#battery {
+  color: #fabd2f;
+}
+
+#battery.warning {
+  color: #fe8019; /* Orange */
+}
+
+#battery.critical {
+  color: #d65d0e; /* Red */
+}
+
+#backlight {
+  color: #fe8019;
+}
+
+#network {
+  color: #b8bb26;
+}
+
+#idle_inhibitor {
+  color: #d65d0e;
+}
+
